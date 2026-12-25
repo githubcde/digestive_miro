@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #fff6ea 0%, #f3e8ff 50%, #e0f7fa 100%);
+  margin: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.font-game {
+  font-family: 'Jua', 'Noto Sans KR', sans-serif;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border: 3px solid #f0e4d7;
+  box-shadow: 0 12px 28px rgba(107, 79, 79, 0.12);
+}
+
+.btn-bubble {
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.btn-bubble:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+}
+
+.btn-bubble:disabled {
+  cursor: default;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float {
+  animation: floatSoft 2.6s ease-in-out infinite;
+}
+
+.dpad-btn {
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px solid #d6c7b2;
+  box-shadow: 0 3px 0 #d6c7b2;
+  user-select: none;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+.dpad-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #d6c7b2;
+  background: #fef3c7;
+}
